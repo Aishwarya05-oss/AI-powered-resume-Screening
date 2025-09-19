@@ -1,0 +1,12 @@
+boto3>=1.26
+botocore
+numpy
+scikit-learn
+sentence-transformers>=2.2.2
+transformers
+torch
+streamlit
+python-magic
+python-docx
+pdfplumber
+requests
